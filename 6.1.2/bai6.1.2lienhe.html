@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <Title>halloween</Title>
+        <style>
+            .bg{
+                height: 100%;
+                width: 100%;
+                
+            }
+            .text{
+                font-size: 20px;
+                font-family: monospace;
+            }
+            .text a:hover{
+                color: red;
+            }
+            .trang-chu{
+                position: absolute;
+                top: 120px;
+                left: 170px;
+                border: 4px solid rgb(248, 181, 47);
+                background-color: rgb(245, 181, 55);
+                border-radius: 30px;
+            }
+            .trang-chu a{
+                text-decoration: none;
+                color: brown;
+            }
+            .text2 a{
+                 text-decoration: none;
+                color: brown;
+            }
+            .text2{
+                position: absolute;
+                top: 220px;
+                left: 170px;
+                border: 4px solid rgb(248, 181, 47);
+                background-color: rgb(245, 181, 55);
+                border-radius: 30px;
+            }
+
+            .text3{
+                position: absolute;
+                top: 290px;
+                left: 170px;
+                border: 4px solid rgb(248, 181, 47);
+                background-color: rgb(245, 181, 55);
+                border-radius: 30px;
+            }
+            .text3 a{
+                text-decoration: none;
+                color: brown;
+            }
+            .text4{
+                position: absolute;
+                top: 380px;
+                left: 170px;
+                border: 4px solid rgb(248, 181, 47);
+                background-color: rgb(245, 181, 55);
+                border-radius: 30px;
+            }
+            .text4 a{
+                text-decoration: none;
+                color: brown;
+
+            }
+            .text5{
+                position: absolute;
+                top: 480px;
+                left: 170px;
+                border: 4px solid rgb(248, 181, 47);
+                background-color: rgb(245, 181, 55);
+                border-radius: 30px;
+            }
+            .text5 a{
+                text-decoration: none;
+                color: brown;
+            }
+            .cat{
+                height: 70px;
+                position: absolute;
+                left: 90px;
+                top: 100px;
+            }
+            .pumpkin{
+                height: 70px;
+                position: absolute;
+                left: 90px;
+                top: 190px;
+            }
+
+            .bat{
+                height: 70px;
+                position: absolute;
+                left: 90px;
+                top: 270px;
+            }
+            .mummy{
+                height: 70px;
+                position: absolute;
+                left: 90px;
+                top: 360px;
+            }
+            .house{
+                height: 70px;
+                position: absolute;
+                left: 90px;
+                top: 460px;
+            }
+            h1{
+                position: absolute;
+                left: 440px;
+                font-family: 'Courier New', Courier, monospace;
+                font-size: 60px;
+                color:white;
+            }
+            .lienhe{
+                position: absolute;
+                left: 370px;
+                top: 190px;
+                margin-right: 50px;
+                font-size: 25px;
+                border: 5px dotted black;
+                border-radius: 20px;
+                color: white;
+            }
+            .witch{
+                position: absolute;
+                width: 180px;
+                left: 900px;
+                top:350px
+            }
+        </style>
+    </head>
+    <body>
+        <div class="trang chu">
+            <h1><strong>HALLOWEEN PARTY</strong></h1>
+                <div class="text">
+                    <div class="trang-chu">
+                        <a href="bài 6.1.2.html" class="home-btn"> Trang chủ</a>
+                    </div>
+                    <div class="text2">
+                        <a href="bai6.1.2lichsu.html" class="his-btn">Lịch sử</a>
+                    </div>
+                    <div class="text3">
+                        <a href="bai6.1.2menu.html" class="menu-btn">Menu</a>
+                    </div>
+                    <div class="text4">
+                        <a href="bai6.1.2lienhe.html" class="contact-btn">Liên hệ</a>
+                    </div>
+                    <div class="text5">
+                        <a href="bai6.1.2bosuutap.html" class="bst-btn">Bộ sưu tập</a>
+                    </div>
+                    <div class="lienhe">
+                        <h3>If you have any question, please contact me via: </h3>
+                       <ul type="">
+                       <li>Email: <u> ElephantInTheSky@ElephantCorporation.com </u> </li>
+                       <li>Facebook: fb.com/JustAnNormalElephant</li>
+                        
+            </li>
+        </ul>
+        </div>
+                <img class="witch" src="Witch.ico">
+                <img class="house" src="Iconcreme-Halloween-Home.512.png">
+                <img class="bat" src="Iconcreme-Halloween-Bat.512.png">
+                <img class="mummy" src="Iconcreme-Halloween-Mummy.512.png">
+                <img class ="cat" src="Iconcreme-Halloween-Cat.512.png">
+                <img class="pumpkin" src="Iconcreme-Halloween-Pumpkin.512.png">
+                <img class="bg" src="theme.webp">
+                <audio id="clickSound" src="shortsound.mp3"></audio>
+        </div>
+
+          <script>
+            const sound=document.getElementById("clickSound");
+            const buttons=document.querySelectorAll(".home-btn, .his-btn, .menu-btn, .contact-btn, .bst-btn");
+            const detectCollision = (mouseX,mouseY, element)=>{
+                const rect=element.getBoundingClientRect();
+                if(mouseX >= rect.left &&
+                    mouseX <=rect.right&&
+                    mouseY >= rect.top &&
+                    mouseY <=rect.bottom
+                ){
+                    return true;
+                }
+                return false;
+            };
+        </script>
+    </body>
+</html>

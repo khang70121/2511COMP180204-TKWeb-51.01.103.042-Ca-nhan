@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            .menu{
+                background-color: gray;
+                height:40px;
+                width: 1280px;
+                border: 0px 5px;
+            }
+            .menu li{
+                list-style: none;
+                display:inline-block;
+            }
+            .menu li a{
+                text-decoration: none;
+                color: white;
+                padding: 00px 40px;
+                line-height: 40px;
+                display: block;
+            }
+            .menu li a:hover{
+                background-color: white;
+                color: black;
+                border-bottom: 3px solid black;
+            }
+        </style>
+    </head>
+    <body>
+        <div class = "menu">
+            <ul>
+                <li><a href ="Trang chu.html"> Trang chủ</a></li>
+                <li><a href ="Ke hoach.html"> Kế hoạch học tập</a></li>
+                <li><a href ="So Thich.html"> Sở thích</a></li>
+                <li><a href ="Lien he.html"> Liên hệ/Góp ý</a></li>
+            </ul>
+        </div>
+        <form>
+            <fieldset>
+                <legend> Personal Information </legend>
+                Your name:
+                <br> <input type="text" name="name" placeholder="Enter your name">
+                <br>
+                Student ID/Type "Teacher" if you are a teacher 
+                <br><input type="text" name="ID" placeholder="Enter your ID">
+            </fieldset>
+            <fieldset>
+                <legend>Gender</legend>
+                <input type="radio" name = "Gender" value="male"> Male
+                <input type="radio" name = "Gender" value="female" > Female
+            </fieldset>
+            <textarea rows="7" cols="55">Enter your idea here</textarea>
+            <br>
+            <input type="button" name="Submit" value ="Submit">
+        </form>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5543.245185876929!2d106.683292292764!3d10.760183710874891!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752f1b91dddf0b%3A0x1ab004c91f448812!2zVHLGsOG7nW5nIMSQ4bqhaSBo4buNYyBTxrAgcGjhuqFtIFRow6BuaCBwaOG7kSBI4buTIENow60gTWluaA!5e0!3m2!1svi!2s!4v1761316116297!5m2!1svi!2s" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </body>
+</html>

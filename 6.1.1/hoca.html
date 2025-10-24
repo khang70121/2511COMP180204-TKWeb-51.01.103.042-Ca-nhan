@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Hồ cá</title>
+        <link rel="stylesheet" href="hocastyle.css">
+    </head>
+    <body>
+        <button onclick="Back();">Change background</button>
+        <button onclick="sound()">Play/Stop Music</button>
+        <audio id="myAudio" src="ocean.mp3" loop></audio>
+        <script>  
+            let count1 = 0;
+            let count2 = 0;
+            var img = "wp9326811.jpg";
+            function Back(){
+                count1++;
+                if (count1 % 3 == 0){
+                    img = "wp9326811.jpg";
+                }
+                else if (count1 % 3 == 1){
+                    img = "sea2.jpg";
+                }
+                else{
+                    img = "sea3.webp";
+                }
+                document.getElementById("backgroundImg").src = img
+            }
+            function sound(){
+                count2++;
+                if (count2 % 2 == 0){
+                    const audio = document.getElementById("myAudio");
+                    audio.pause();
+                }
+                else{
+                    const audio = document.getElementById("myAudio");
+                    audio.play();
+                }
+            }
+        </script>
+        <div style="width:700px; height:600px;">
+            <img id="backgroundImg" src="wp9326811.jpg" width="700px" height="600px">
+            <div id = "shark"><img src = "shark.png"></div>
+            <div id = "diver1"><img src = "diver1.png"></div>
+            <div id = "diver2"><img src = "diver2.png"></div>
+            <div id = "diver3"><img src = "diver3.png"></div>
+            <div id = "turtle"><img src = "turtle.png"></div>
+            <div id = "School"><img src = "faintSchool.png"></div>
+            <div id = "fish"><img src = "goldFishSchool.png"></div>
+        </div>
+    </body>
+</html>

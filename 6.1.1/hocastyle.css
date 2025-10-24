@@ -1,0 +1,103 @@
+#shark{
+    position:absolute;
+    animation-name: Shark;
+    animation-duration: 8s;
+    animation-iteration-count: infinite;
+    animation-play-state: running;
+}
+@keyframes Shark {
+    0% {left: 50px; top: 200px;}
+    20% {left: 150px; top: 200px;}
+    40% {left: 250px; top: 150px;}
+    50% {left: 300px; top: 40px;}
+    60% {left: 300px; top: 50px;}
+    80% {left: 250px; top: 200px;}
+    100% {left: 50px; top: 200px;transform: scaleX(-1);}
+}
+#diver1{
+    position:absolute;
+    animation-name: Diver1;
+    animation-duration: 12s;
+    animation-iteration-count: infinite;
+    animation-play-state: running;
+}
+#diver2{
+    position:absolute;
+    animation-name: Diver2;
+    animation-duration: 14s;
+    animation-iteration-count: infinite;
+    animation-play-state: running;
+}
+#diver3{
+    position:absolute;
+    animation-name: Diver3;
+    animation-duration: 11s;
+    animation-iteration-count: infinite;
+    animation-play-state: running;
+}
+#turtle{
+    position:absolute;
+    animation-name: Turtle;
+    animation-duration: 30s;
+    animation-iteration-count: infinite;
+    animation-play-state: running;
+}
+#School{
+    position:absolute;
+    animation-name: School;
+    animation-duration: 12s;
+    animation-iteration-count: infinite;
+    animation-play-state: running;
+}
+#fish{
+    position:absolute;
+    animation-name: Fish;
+    animation-duration: 20s;
+    animation-iteration-count: infinite;
+    animation-play-state: running;
+}
+@keyframes Diver1 {
+    0% {left: 50px; top: 300px;}
+    20% {left: 150px; top: 300px;}
+    40% {left: 250px; top: 150px;}
+    50% {left: 300px; top: 70px;}
+    60% {left: 300px; top: 50px;}
+    80% {left: 100px; top: 200px;}
+    100% {left: 50px; top: 300px;transform: scaleX(-1);}
+}
+@keyframes Diver2 {
+    0% {left: 50px; top: 400px;}
+    20% {left: 150px; top: 300px;}
+    40% {left: 200px; top: 170px;}
+    50% {left: 300px; top: 90px;}
+    60% {left: 300px; top: 100px;}
+    80% {left: 180px; top: 200px;}
+    100% {left: 50px; top: 200px;transform: scaleX(-1);}
+}
+@keyframes Diver3 {
+    0% {left: 50px; top: 200px;}
+    20% {left: 150px; top: 200px;}
+    40% {left: 250px; top: 150px;}
+    50% {left: 300px; top: 40px;}
+    60% {left: 300px; top: 50px;}
+    80% {left: 250px; top: 200px;}
+    100% {left: 50px; top: 200px;transform: scaleX(-1);}
+}
+@keyframes Turtle {
+    0% {left: 50px; top: 540px;}
+    50% {left: 600px; top: 540px;}
+    100% {left: 50px; top: 540px;transform: scaleX(-1);}
+}
+@keyframes School {
+    0% {left: 200px; top: 600px;}
+    100% {left: 200px; top: 50px;;}
+}
+@keyframes Fish {
+    0% {left: 50px; top: 200px;}
+    20% {left: 300px; top: 200px;}
+    40% {left: 550px; top: 175px;}
+    50% {left: 650px; top: 150px;}
+    60% {left: 500px; top: 160px;}
+    80% {left: 250px; top: 200px;}
+    100% {left: 50px; top: 200px;transform: scaleX(-1);}
+}
